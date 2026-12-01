@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Páginas puente de los enlaces que comparte la app: sin contenido propio y con
+# infinitas URL (un código por sala, duelo o amistad). /reto no se bloquea: se
+# puede rastrear, pero lleva noindex (necesita sus JS/CSS para verse bien).
+Disallow: /duel/
+Disallow: /join/
+Disallow: /friend/
+
+Sitemap: https://www.letrixa.app/sitemap.xml
+
+# LexiBlitz se sirve bajo /lexiblitz vía rewrite (ver vercel.json). Su sitemap
+# lo genera aquel proyecto; los rastreadores solo leen el robots.txt de la raíz
+# del host, así que la referencia tiene que vivir en este fichero.
+Sitemap: https://www.letrixa.app/lexiblitz/sitemap.xml

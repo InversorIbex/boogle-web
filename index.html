@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Plantilla de la SPA. En producción se publica como /app.html con
+       noindex (scripts/build-site.mjs) y solo la sirven, por rewrite, las
+       páginas puente de los enlaces de la app (/duel, /join, /friend) y /reto.
+       Las páginas indexables (home, LETRIXA, guías, legales) son HTML estático
+       con su propio <head>: aquí no hay canónica, hreflang ni JSON-LD. -->
+  <title>LETRIXA</title>
+  <meta name="description" content="LETRIXA, the Boggle-style multiplayer word game for Android: 1v1 matches with ELO, rooms with friends, duels and a daily word challenge." />
+  <meta name="theme-color" content="#0f0f1a" />
+
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Vista previa al compartir enlaces de duelo, sala o amistad por WhatsApp. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LETRIXA" />
+  <meta property="og:title" content="LETRIXA — word game" />
+  <meta property="og:description" content="Find words on the board and challenge your friends. Free on Android." />
+  <meta property="og:image" content="https://www.letrixa.app/og/letrixa.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://www.letrixa.app/og/letrixa.png" />
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
